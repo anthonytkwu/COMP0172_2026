@@ -8,6 +8,7 @@ This repository contains the lab sessions for the UCL module **COMP0172 AI for B
 - **Lab 2**: Leukemia cell classification (CNNs, transfer learning)
 - **Lab 3**: Federated learning for white blood cell classification (CNNs, federated averaging)
 - **Lab 4**: Feature importance for heart disease prediction (logistic regression coefficients, MDI, permutation importance, SHAP)
+- **Lab 5**: Explainability for brain MRI tumour classification (transfer learning, Grad-CAM, saliency maps)
 
 
 ## Usage
